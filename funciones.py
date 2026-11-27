@@ -133,6 +133,9 @@ def cargar_libros_desde_csv(ruta: str)->list:
 
     claves_csv = ["isbn", "titulo", "autor", "genero", "anio", "stock", "cantidad_prestamos"]
 
+    archivo = open(ruta, "a")
+    archivo.close()
+
     archivo = open(ruta, "r")  
 
     lineas = archivo.readlines()  
